@@ -1,0 +1,500 @@
+:root {
+    --main-color: #f2e1d6;/* צבע קרם בהיר */
+    --accent-color: #4a536b;/* צבע כחול מרגיע */
+    --highlight-color: #ff9a8d;/* צבע כתום  */
+    --text-color: #333333;/* צבע טקסט כהה */
+    --button-color: #aed6dc;/* צבע כפתור רך */
+}
+/* עיצוב כללי לדף */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;/* הסרת רווחים חיצוניים */
+    padding: 0;/* הסרת רווחים פנימיים */
+    background-color:#f2e1d6;
+    color: var(--accent-color);
+}
+/* מיכל מרכזי לכל הדף, כולל ריווח פנימי */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;/* מיישר את המיכל למרכז הדף */
+    padding: 10px;
+}
+.container1{
+    width: 90%;
+    max-width: 1200px;
+    margin: 10px auto;
+    padding: 20px;
+    border:var(--highlight-color) 1.5px solid;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+.container2{
+    width: 90%;
+    max-width: 1200px;
+    margin: 10px auto;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+/* עיצוב החלק העליון של הדף (header) */
+header {
+    position: sticky;
+    top: 0;
+    background-color: #4a536b;
+    padding: 5px 5px;
+    margin-bottom: 0;
+    text-align: center;/* יישור טקסט למרכז */
+    color:#ff9a8d;
+}
+
+.title {
+    text-align: center;
+}
+/* עיצוב ניווט */
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 5px;
+    justify-content: center; /* מצמיד את כל הפריטים לאמצע */
+    display: flex;
+}
+.menu li {
+    position: relative;
+    margin-right: 20px;
+}
+.menu a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* תת-תפריט מוסתר כברירת מחדל */
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    left: 0; /* מיושר בדיוק לפי הפריט הראשי */
+    top: 100%; /* ממקם את התת-תפריט ישר מתחת לפריט */
+    z-index: 60; /* מבטיח שהתפריט תמיד יופיע מעל */
+    display: none;
+}
+/* שינוי צבע הכפתורים בתת-תפריט */
+.submenu a {
+    background:#f2e1d6; 
+    border: #4a536b solid 2px;
+    padding: 10px 15px;
+    display: block;
+    color:#4a536b;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap; /* מונע שבירת שורות */
+}
+/* הצגת תת-תפריט בצורה מסודרת */
+.dropdown:hover .submenu {
+    display: block;
+}
+
+/* עיצוב בעת ריחוף */
+.menu a:hover,
+.submenu a:hover {
+    color: var(--highlight-color)
+}
+/* לוגו */
+.logo {
+    width: 100px; 
+    height: auto; /* שמירה על יחס הצור של הלוגו */
+    position: absolute; /* מאפשר מיקום גמיש */
+    top: 14px; 
+    right: 40px; 
+    z-index: 10; /* מבטיח שהלוגו יהיה מעל רכיבים אחרים */
+    margin: 2px;
+}
+/* המבורגר */
+.amburger{
+    display: none;
+}
+/* לחצן חזור */
+.back-button {
+    position: fixed;
+    top: 170px;
+    right: 30px;
+    background: #ff9a8d;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    z-index: 50; /* מבטיח שהלוגו יהיה מעל רכיבים אחרים */
+}
+.back-button:hover {
+    background: #ff7a6c;
+    transform: scale(1.2,1.2);
+}
+.back-button .material-icons {
+    font-size: 24px;
+}
+
+/* פונטים */
+h1{
+    color: var(--highlight-color);
+    text-align: center;
+    font-size: 30px;
+}
+h2{
+    font-size: 30px;
+}
+    
+h3 {
+    text-align: center;
+    font-size: 20px;
+    color: var(--accent-color);
+}
+.footers{
+    background-color: #4a536b;
+    height: 40px;
+    width: 100%;
+    margin-bottom: 0;
+    bottom: 0px;
+}
+.footers p{
+    color: #ff9a8d;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    margin-bottom: 0;
+    bottom: 0px;
+}
+/* כפתור קריאה לפעולה */
+.cta-button {
+    display: inline-block;
+    background-color: #ff9a8d;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1.7em;
+    text-decoration: none;
+    margin: 0px;
+    border-radius: 150px;
+    left: 10px;
+    position: fixed;
+    left: 20px;
+    top: 150px;
+    animation: pulse 1.6s infinite;
+}
+.cta-button:hover {
+    background-color: white; 
+    color: #ff9a8d;
+}
+.courses-section {
+    padding: 20px;/* ריפוד פנימי */
+}
+.courses-section h2 {
+    color: var(--accent-color);
+    text-align: center;
+}
+/* פרטי קורסים,סרגל קורסים (tabs) */
+.tabs,
+.courses-content {
+    display: flex;/* הצגת אובייקטים באופן אופקי */
+    justify-content: space-around;/*ריווח שווה בין האובייקטים*/
+    margin-bottom: 20px;/* רווח תחתון */
+    padding-top: 10px;
+    padding-bottom: 10px;
+    gap: 10px 10px;
+    flex-wrap: wrap;
+    width: 100%;
+    text-decoration: none;/* מסיר קו תחתון מהקישורים */
+}
+/* כפתור קורס */
+.tab-btn {
+    width: 200px;
+    height: 200px;
+    background-color: var(--button-color);
+    border: none;/* ללא גבול */
+    padding: 10px 10px;/* ריפוד פנימי */
+    font-size: 25px;
+    color: #4a536b;
+    cursor: pointer;/* סמן עכבר עם אייקון יד */
+    transition: background-color 0.3s;/* מעבר חלק בצבע הרקע בעת hover */
+    text-decoration: none;/* מסיר קו תחתון מהקישורים */
+}
+.tab-btn a{
+    text-decoration: none;
+    color:var(--main-color);
+    font-style: italic;
+
+}
+.tab-btn:hover {
+    background-color: var(--highlight-color);
+    
+}
+
+.course-details{
+    width: 90%;
+    max-width: 1200px;/* מקסימום רוחב 1200 */
+    margin: 10px auto;/* מיישר את המיכל למרכז הדף */
+    padding: 20px;/* ריפוד פנימי */
+    border:var(--highlight-color) 1.5px solid;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+/* עיצוב הקרוסלה */
+.container h2{
+    text-align: center;
+}
+
+.carousel-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.carousel-container {
+    width: 80%;
+    overflow: hidden;
+    margin-top: 20px;
+    position: relative;
+}
+
+.carousel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-item {
+    min-width: 100%;/* כל תגובה תופס את כל הרוחב */
+    box-sizing: border-box;/* לוודא שאין חפיפות או שולי רווח */
+    text-align: center;
+    background-color: var(--accent-color);
+    color: var(--highlight-color);
+    border-radius: 15px;
+    font-size: 1.5em;
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+/* כפתורי ניווט */
+.carousel-controls {
+    margin-top: 10px;
+    display: flex;
+    justify-content:space-around;
+}
+
+button {
+    background-color: var(--highlight-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+    margin: 0 10px;
+}
+
+button:hover {
+    background-color: var(--button-color);
+}
+.consultation-btn a{
+    text-decoration: none;
+    color: #4a536b;
+}
+
+.prev {
+    margin-right: 10px;
+}
+
+.footer{
+    margin: 20px auto;
+    padding: 10px;
+    margin-bottom: 0px;
+    background-color: var(--accent-color);
+    transition: box-shadow 0.3s ease-in-out;
+    text-align: center;
+    font-size: 1.5em;
+    color: var(--highlight-color);
+}  
+.footer h3{
+    color: var(--highlight-color);
+}
+/* אודות */
+h4{
+    font-size: 30px;
+    color: var(--highlight-color);
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+h2 a{
+    text-decoration: none;/* מסיר קו תחתון מהקישורים */
+    color: var(--highlight-color);
+}
+h2 a :hover{
+    color: var(--button-color);
+    font-size: 35px;
+}
+h6{
+    padding:0 auto;
+    margin: 7px;
+    color: #4a536b;
+    text-align: center;
+    font-size: 2em;
+}
+
+/* ============================ */
+/*      טופס הצטרפות           */
+/* ============================ */
+.form-section form {
+    width: 80%;
+    margin: 0 auto;
+    padding: 30px;
+    background-color:var(--main-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(74, 83, 107, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+    display: flex;/* הצגת שדות הטופס באופן אנכי */
+    flex-direction: column;/* סדר שדות הטופס אחד אחרי השני */
+    padding: 20px;/* ריפוד פנימי */
+}
+
+label {
+    margin-bottom: 8px;/* רווח תחתון */
+}
+
+input,
+textarea {
+    margin-bottom: 12px;/* רווח תחתון */
+    padding: 10px;/* ריפוד פנימי */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+
+button {
+    padding: 12px 20px;/* ריפוד פנימי */
+    background-color: var(--highlight-color);
+    color: white;/* צבע טקסט לבן */
+    border: none;/* ללא גבול */
+    border-radius: 8px;
+    cursor: pointer;/* סמן עכבר עם אייקון יד */
+    font-size: 18px;
+}
+
+button:hover {
+    background-color: var(--button-color);
+    /* צבע ורוד בעת hover */
+}
+
+/* ============================ */
+/*          עמוד צור קשר       */
+/* ============================ */
+
+.contact-options {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    justify-content: space-around;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+    
+}
+
+.contact-option{
+    background-color: var(--highlight-color);
+    padding: 20px;
+    width: 30%;
+    border-radius: 100px;
+    box-shadow: 0 4px 20px rgba(74, 83, 107, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+}
+.icon{
+    transition: all 0.5s ease, opacity 0.3s ease; /* האנימציה תהיה חלקה לכל התכונות */
+    color:var(--button-color);
+}
+.icon:hover {
+    transform: rotate(60deg)
+    translateY(-10px); /* סיבוב ותחזית למעלה ב-10px */
+    filter: brightness(1.5);
+    color: var(--accent-color);
+}
+.contact-option a{
+    text-decoration: none;
+    color:azure;
+    font-size: 1.2em;
+}
+.contact-option a:hover{
+color: var(--accent-color);
+}
+
+.contact-option:hover {
+    background-color: var(--button-color);
+}
+
+/* עיצוב רגיש לרוחב מסך (Responsive) */
+html, body {
+    overflow-x: hidden; /* מונע גלילה אופקית */
+    text-align: center; /* ממרכז את כל התוכן */
+}
+
+/* desktop */
+@media (max-width: 1200px) {
+    .amburger{
+        display: none;
+    }
+}
+/* tablet */
+@media (max-width: 1024px) {
+
+}
+/* largh mobile */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 25px; /* הקטנת כותרות במסכים קטנים */
+    }
+    .back-button{
+        margin: 0;
+        left: 2px;
+        top: 160px;
+    }
+    .logo{
+        width: 60px; 
+        height: auto;
+        top: 14px; 
+        right: 10px; 
+    }
+
+}
+/* mobile */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 14px; /* הקטנת כותרות במסכים קטנים */
+    }
+    .menu {
+        display: none; 
+    }
+
+    .amburger{
+        display: block;
+    }
+    
+    .logo{
+        width: 40px; 
+        height: auto;
+        top: 14px; 
+        right: 10px; 
+    }
+}

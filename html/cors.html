@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>דף קורסים</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body dir="rtl">
+
+    <header>
+
+        <h1>הדרכה והכשרה למורות מקצועיות</h1> <!-- כותרת האתר -->
+
+        <nav>
+            <img src="../לוגו לאתר/לוגו!.png" alt="אייקון" class="logo">
+            <ul class="menu">
+                <li class="dropdown">
+                    <a href="../home.html">דף הבית</a> <!-- קישור לדף הבית -->
+                    <ul class="submenu">
+                        <li><a href="../html/cors.html">קורסים</a> <!-- קישור לדף הקורסים -->
+                        </li>
+                        <li><a href="../html/about.html">אודות</a> <!-- קישור לדף אודות -->
+                        </li>
+                        <li><a href="../html/form.html">הצטרפות</a><!-- קישור לדף הצטרפות למערכת -->
+                        </li>
+                        <li><a href="../html/contact.html">צור קשר</a> <!-- קישור לדף צור קשר -->
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="../html/cors.html">קורסים</a> <!-- קישור לדף הקורסים -->
+                    <ul class="submenu">
+                        <li><a href="../html/cors.html">מתחילות</a> <!-- קישור לדף הקורסים -->
+                        </li>
+                        <li><a href="../html/cors.html">מתקדמות</a> <!-- קישור לדף הקורסים -->
+                        </li>
+                        <li><a href="../html/cors.html">יסודי</a> <!-- קישור לדף הקורסים -->
+                        </li>
+                        <li><a href="../html/cors.html">תיכון</a> <!-- קישור לדף הקורסים -->
+                        </li>
+                        <li><a href="../html/cors.html">סמינר</a> <!-- קישור לדף הקורסים -->
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="../html/about.html">אודות</a> <!-- קישור לדף אודות -->
+                    <ul class="submenu">
+                        <li><a href="../html/about.html">אצלנו</a> <!-- קישור לדף אודות -->
+                        </li>
+                        <li><a href="../html/about.html">למה אנחנו</a> <!-- קישור לדף אודות -->
+                        </li>
+                        <li><a href="../html/about.html">קהילה</a> <!-- קישור לדף אודות -->
+                        </li>
+                        <li><a href="../html/about.html">תמיכה</a> <!-- קישור לדף אודות -->
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="../html/form.html">הצטרפות</a> <!-- קישור לדף הצטרפות למערכת -->
+                    <ul class="submenu">
+                        <li><a href="../html/form.html">פרטים</a><!-- קישור לדף הצטרפות למערכת -->
+                        </li>
+                        <li><a href="../html/form.html">שאלות</a><!-- קישור לדף הצטרפות למערכת -->
+                        </li>
+                        <li><a href="../html/form.html">תשלומים</a><!-- קישור לדף הצטרפות למערכת -->
+                        </li>
+                        <li><a href="../html/form.html">מגמות</a><!-- קישור לדף הצטרפות למערכת -->
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="../html/contact.html">צור קשר</a> <!-- קישור לדף צור קשר -->
+                    <ul class="submenu">
+                        <li><a href="../html/contact.html">אימייל </a> <!-- קישור לדף צור קשר -->
+                        </li>
+                        <li><a href="../html/contact.html">טלפון</a> <!-- קישור לדף צור קשר -->
+                        </li>
+                        <li><a href="../html/contact.html">פקס</a> <!-- קישור לדף צור קשר -->
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <div class="amburger">&#9776;</div>
+    </header>
+    <button class="back-button" onclick="goBack()">
+        <span class="material-icons">arrow_forward</span>
+    </button>
+    <div class="container">
+        <h1>בחרי את הקורס המתאים לך!</h1>
+    </div>
+
+    <section class="courses-section">
+        <div class="container">
+            <h2>קורסים זמינים</h2>
+            <a href="../html/pay.html" class="cta-button">לתשלום</a> <!-- כפתור קריאה לפעולה -->
+            <div class="tabs">
+                <div class="tab">
+                    <button class="tab-btn"> נראות
+                        <a href="../video/נראות.mp4" target="לצפייה בקורס נראות">לצפייה </a>
+                    </button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">ניהול זמן
+                        <a href="../video/ניהול זמן למורות.mp4" target="קורס ניהול זמנים">לצפייה</a>
+                    </button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">דוגמא אישית
+                        <a href="../video/דוגמא אישית.mp4" target="קורס ניהול זמנים">לצפייה</a>
+                    </button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">פדגוגיה חדשנית בכיתה</button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">חשיבות ההפסקות
+                        <a href="../video/הפסקה.mp4" target="קורס ניהול זמנים">לצפייה</a>
+                    </button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">התמודדות עם תלמידים בעלי צרכים מיוחדים
+                        <a href="../video/התמודדות עם תלמידים מיוחדים.mp4" target="קורס ניהול זמנים">לצפייה</a>
+                    </button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">אסטרטגיות ללמידה פעילה
+                        <a href="../video/אסטרטגיות.mp4" target="קורס ניהול זמנים">לצפייה</a>
+                    </button>
+
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">טיפים
+                        <a href="../video/טיפים.mp4" target="קורס ניהול זמנים">לצפייה</a>
+                    </button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">עידוד חשיבה יצירתית אצל תלמידים
+                        <a href="../video/עידוד חשיבה יצירתית.mp4" target="קורס ניהול זמנים">לצפייה</a>
+                    </button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">פתיחת שיעור
+                        <a href="../video/פתיחת שיעור.mp4" target="קורס ניהול זמנים">לצפייה</a>
+                    </button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">התמודדות עם שחיקה במקצוע ההוראה</button>
+                </div>
+                <div class="tab">
+                    <button class="tab-btn">ניהול כיתה ותקשורת אפקטיבית</button>
+                </div>
+            </div>
+
+            <div class="courses-content">
+                <div class="course-details">
+                    <p id="bottom">
+                    <h3>נראות</h3>
+                    </p>
+                    <p>
+                        בניית כללי כיתה ברורים והגדרת ציפיות.
+                        אסטרטגיות להתמודדות עם בעיות התנהגות.
+                        טכניקות לתקשורת אפקטיבית עם תלמידים והורים.
+                        פיתוח אמפתיה ושיח מקרב.
+                        יצירת סביבה חיובית שתומכת בלמידה.</p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom2">
+                    <h3>ניהול זמן</h3>
+                    </p>
+                    <p>ניהול זמן למורים
+                        תכנון שבועי ואיזון בין עבודה לבית.
+                        כלים לניהול משימות אישיות ומקצועיות (Trello, Asana).
+                        טכניקות יעילות לניהול כיתה בזמן השיעור.
+                        יצירת עדיפויות והתמודדות עם עומסים.
+                        שילוב עקרונות מיינדפולנס להורדת סטרס יומיומי.
+                    </p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom3">
+                    <h3>דוגמא אישית</h3>
+                    </p>
+                    <p> היכרות עם פלטפורמות ללמידה מקוונת (Google Classroom, Moodle, Microsoft Teams).
+                        שימוש בכלים ליצירת תוכן אינטראקטיבי (Kahoot, Quizizz, Mentimeter).
+                        שילוב טכנולוגיות מתקדמות כמו בינה מלאכותית וצ'אטבוטים בהוראה.
+                        יצירת סרטוני למידה באמצעות כלים פשוטים לעריכה (Canva, Powtoon, Camtasia).
+                        ניהול למידה היברידית: טיפים לניהול תלמידים בכיתה ובבית במקביל.
+                    </p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom4">
+                    <h3>פדגוגיה חדשנית בכיתה</h3>
+                    </p>
+                    <p>
+                        פדגוגיה חדשנית בכיתה
+                        עקרונות הפדגוגיה החדשנית: למידה ממוקדת תלמיד ולמידה מותאמת אישית.
+                        מודלים חדשניים להוראה כמו כיתה הפוכה (Flipped Classroom) ולמידה מבוססת פרויקטים (PBL).
+                        דרכים להטמעת מיומנויות המאה ה-21 (חשיבה ביקורתית, עבודת צוות, יזמות).
+                        שימוש בטכנולוגיה לקידום חדשנות בכיתה.
+                        דוגמאות ותרגולים מהשטח.
+                    </p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom5">
+                    <h3>חשיבות ההפסקות</h3>
+                    </p>
+                    <p>
+                        ניהול כיתה ותקשורת אפקטיבית
+                        בניית כללי כיתה ברורים והגדרת ציפיות.
+                        אסטרטגיות להתמודדות עם בעיות התנהגות.
+                        טכניקות לתקשורת אפקטיבית עם תלמידים והורים.
+                        פיתוח אמפתיה ושיח מקרב.
+                        יצירת סביבה חיובית שתומכת בלמידה.
+                    </p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom6">
+                    <h3>התמודדות עם תלמידים בעלי צרכים מיוחדים</h3>
+                    </p>
+                    <p> היכרות עם פלטפורמות ללמידה מקוונת (Google Classroom, Moodle, Microsoft Teams).
+                        שימוש בכלים ליצירת תוכן אינטראקטיבי (Kahoot, Quizizz, Mentimeter).
+                        שילוב טכנולוגיות מתקדמות כמו בינה מלאכותית וצ'אטבוטים בהוראה.
+                        יצירת סרטוני למידה באמצעות כלים פשוטים לעריכה (Canva, Powtoon, Camtasia).
+                        ניהול למידה היברידית: טיפים לניהול תלמידים בכיתה ובבית במקביל.
+                    </p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom7">
+                    <h3>אסטרטגיות ללמידה פעילה</h3>
+                    </p>
+                    <p>כלים דיגיטליים להוראה מקוונת
+                        היכרות עם פלטפורמות ללמידה מקוונת (Google Classroom, Moodle, Microsoft Teams).
+                        שימוש בכלים ליצירת תוכן אינטראקטיבי (Kahoot, Quizizz, Mentimeter).
+                        שילוב טכנולוגיות מתקדמות כמו בינה מלאכותית וצ'אטבוטים בהוראה.
+                        יצירת סרטוני למידה באמצעות כלים פשוטים לעריכה (Canva, Powtoon, Camtasia).
+                        ניהול למידה היברידית: טיפים לניהול תלמידים בכיתה ובבית במקביל.
+                    </p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom8">
+                    <h3>טיפים</h3>
+                    </p>
+                    <p> טיפים
+                        היכרות עם פלטפורמות ללמידה מקוונת (Google Classroom, Moodle, Microsoft Teams).
+                        שימוש בכלים ליצירת תוכן אינטראקטיבי (Kahoot, Quizizz, Mentimeter).
+                        שילוב טכנולוגיות מתקדמות כמו בינה מלאכותית וצ'אטבוטים בהוראה.
+                        יצירת סרטוני למידה באמצעות כלים פשוטים לעריכה (Canva, Powtoon, Camtasia).
+                        ניהול למידה היברידית: טיפים לניהול תלמידים בכיתה ובבית במקביל.
+                    </p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom9">
+                    <h3>עידוד חשיבה יצירתית אצל תלמידים</h3>
+                    </p>
+                    <p>
+                        בניית כללי כיתה ברורים והגדרת ציפיות.
+                        אסטרטגיות להתמודדות עם בעיות התנהגות.
+                        טכניקות לתקשורת אפקטיבית עם תלמידים והורים.
+                        פיתוח אמפתיה ושיח מקרב.
+                        יצירת סביבה חיובית שתומכת בלמידה.</p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom10">
+                    <h3>פתיחת שיעור</h3>
+                    </p>
+                    <p>
+                        בניית כללי כיתה ברורים והגדרת ציפיות.
+                        אסטרטגיות להתמודדות עם בעיות התנהגות.
+                        טכניקות לתקשורת אפקטיבית עם תלמידים והורים.
+                        פיתוח אמפתיה ושיח מקרב.
+                        יצירת סביבה חיובית שתומכת בלמידה.</p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom11">
+                    <h3>התמודדות עם שחיקה במקצוע ההוראה</h3>
+                    </p>
+                    <p>
+                        בניית כללי כיתה ברורים והגדרת ציפיות.
+                        אסטרטגיות להתמודדות עם בעיות התנהגות.
+                        טכניקות לתקשורת אפקטיבית עם תלמידים והורים.
+                        פיתוח אמפתיה ושיח מקרב.
+                        יצירת סביבה חיובית שתומכת בלמידה.</p>
+                </div>
+                <div class="course-details">
+                    <p id="bottom12">
+                    <h3>ניהול כיתה ותקשורת אפקטיבית</h3>
+                    </p>
+                    <p>ניהול כיתה ותקשורת אפקטיבית
+                        בניית כללי כיתה ברורים והגדרת ציפיות.
+                        אסטרטגיות להתמודדות עם בעיות התנהגות.
+                        טכניקות לתקשורת אפקטיבית עם תלמידים והורים.
+                        פיתוח אמפתיה ושיח מקרב.
+                        יצירת סביבה חיובית שתומכת בלמידה.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="container">
+        <h2>מה אומרים המשתתפים?</h2>
+        <div class="comments">
+            <div class="carousel-wrapper">
+                <div class="carousel-container">
+                    <div class="carousel">
+                        <div class="carousel-item">
+                            <p>״קורס מצוין ומועיל, למדתי הרבה!״</p>
+                        </div>
+                        <div class="carousel-item">
+                            <p>״הקורס עזר לי לשדרג את ההוראה בכיתה.״</p>
+                        </div>
+                        <div class="carousel-item">
+                            <p>״המרצים מעולים והחומר מעניין.״</p>
+                        </div>
+                        <div class="carousel-item">
+                            <p>אני מודה לכם מאד בזכותכם אני מורה טובה יותר!!!</p>
+                        </div>
+                        <div class="carousel-item">
+                            <p>כל שיעור הוא מתנה לחיים</p>
+                        </div>
+                        <div class="carousel-item">
+                            <p>מי שרוצה להתמקצע-זה המקום!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="next">→</button>
+                    <button class="prev">←</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h2>ייעוץ אישי לבחירת קורס מותאם אישית</h2>
+        <h3>זקוקה ליעוץ?</h3>
+        <p>לחצי על כפתור הייעוץ למעלה ותקבל תמיכה ממדריך לימודים מקצועי</p>
+        <button class="consultation-btn">
+            <a href="../html/contact.html">צור קשר עם יועץ</a></li> <!-- קישור לדף צור קשר -->
+        </button>
+    </div>
+    <div class="footers">
+        <p>כל הזכויות שמורות @ Tzipy Singer</p>
+    </div>
+    <script>
+        let currentIndex = 0;
+        const items = document.querySelectorAll('.carousel-item');
+        const totalItems = items.length;
+
+        function updateCarousel() {
+            // הזזת הקרוסלה לפי אינדקס הנוכחי
+            // const offset = -currentIndex * 100;
+            const offset = (currentIndex + 1) * 100;
+            document.querySelector('.carousel').style.transform = `translateX(${offset}%)`;
+        }
+
+        function nextCarousel() {
+            const offset = currentIndex * 100 + 1;
+            document.querySelector('.carousel').style.transform = `translateX(${offset}%)`;
+        }
+
+        function prevCarousel() {
+            const offset = currentIndex * 100 - 1
+            document.querySelector('.carousel').style.transform = `translateX(${offset}%)`;
+        }
+
+        document.querySelector('.next').addEventListener('click', () => {
+            // ניווט קדימה
+            currentIndex = (currentIndex + 1) % totalItems;
+            nextCarousel();
+        });
+
+        document.querySelector('.prev').addEventListener('click', () => {
+            // ניווט אחורה
+            currentIndex = (currentIndex - 1) % totalItems;
+            prevCarousel();
+        });
+
+        function goBack() {
+            window.history.back();
+        }
+    </script>
+
+</body>
+
+</html>

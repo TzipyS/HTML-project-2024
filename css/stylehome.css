@@ -1,0 +1,348 @@
+/* ============================ */
+/*        סגנונות כלליים       */
+/* ============================ */
+
+body {
+    font-family: 'Poppins', sans-serif; /* גופן כללי לדף */
+    margin: 0;
+    padding: 0;
+    direction: rtl; 
+    background-color:#f2e1d6; 
+    color: #4a536b; 
+}
+
+h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+p {
+    color: #4a536b;
+    font-size: 1.1em;
+}
+
+/* ============================ */
+/*       כותרת וניווט          */
+/* ============================ */
+header {
+    position: sticky;
+    top: 0;
+    background-color: #4a536b;
+    padding: 20px 9px;
+    text-align: center;/* יישור טקסט למרכז */
+    margin-bottom: 0;
+    color:#ff9a8d;
+}
+
+/* עיצוב ניווט */
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 5px;
+    justify-content: center; /* מצמיד את כל הפריטים לאמצע */
+    display: flex;
+}
+.menu li {
+    position: relative;
+    margin-right: 20px;
+}
+.menu a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* תת-תפריט מוסתר כברירת מחדל */
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    left: 0; /* מיושר בדיוק לפי הפריט הראשי */
+    top: 100%; /* ממקם את התת-תפריט ישר מתחת לפריט */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    z-index: 1000; /* מבטיח שהתפריט תמיד יופיע מעל */
+    display: none;
+}
+
+/* שינוי צבע הכפתורים בתת-תפריט */
+.submenu a {
+    background:#f2e1d6; 
+    border-radius: 3px;
+    border: #4a536b solid 2px;
+    padding: 10px 15px;
+    display: block;
+    color:#4a536b;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap; /* מונע שבירת שורות */
+}
+
+/* הצגת תת-תפריט בצורה מסודרת */
+.dropdown:hover .submenu {
+    display: block;
+}
+
+/* עיצוב בעת ריחוף */
+.menu a:hover,
+.submenu a:hover {
+    color: var(--highlight-color)
+}
+.amburger{
+    display: none;
+}
+/* ============================ */
+/*        תוכן ראשי            */
+/* ============================ */
+
+.home-container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 30px;
+    background-color:#f7eadf;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(74, 83, 107, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.main {
+    text-align: center;
+    font-size: 1.5em;
+    color: #ff9a8d;
+}
+/* לוגו מורות לומדות */
+.logo {
+    width: 100px; /* הגדרת רוחב הלוגו */
+    height: auto; /* שמירה על יחס הצור של הלוגו */
+    position: absolute; /* מאפשר מיקום גמיש */
+    top: 10px; 
+    right: 40px; 
+    z-index: 10; /* מבטיח שהלוגו יהיה מעל רכיבים אחרים */
+    margin: 2px;
+}
+/* תמונה */
+.img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+}
+/* כפתור חזרה */
+.back-button {
+    position: fixed;
+    top: 170px;
+    right: 40px;
+    background: #ff9a8d;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    animation: pulse 2s infinite;
+}
+
+.back-button:hover {
+    background: #ff7a6c;
+    transform: scale(1.2,1.2);
+}
+
+.back-button .material-icons {
+    font-size: 24px;
+}
+
+
+/* ============================ */
+/*        אזור HERO            */
+/* ============================ */
+
+/* כפתור קריאה לפעולה */
+.cta-button {
+    display: inline-block;
+    background-color: #ff9a8d;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    text-decoration: none;
+    margin-top: 20px;
+    animation: pulse 1.6s infinite;
+}
+
+.cta-button:hover {
+    background-color: white; 
+    color: #ff9a8d;
+}
+
+/* ============================ */
+/*       אזור פיצ'רים         */
+/* ============================ */
+
+.home-container h1{
+    text-align: center;
+    padding: 7px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.feature {
+    background-color: #aed6dc; /* רקע כחול בהיר */
+    padding: 20px;
+    width: 30%;
+    box-shadow: 0 4px 8px rgba(74, 83, 107, 0.1);
+}
+
+.feature h3 {
+    font-size: 1.5em;
+}
+
+.feature p {
+    font-size: 1em;
+    color: #555;
+}
+.footer{
+    background-color: #4a536b;
+    height: 40px;
+    width: 100%;
+}
+.footer p{
+    color: #ff9a8d;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+}
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.7;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+/* ============================ */
+/*       התאמות למסכים גדולים       */
+/* ============================ */
+@media (min-width: 1400px) {
+    .home-container {
+        max-width: 1200px; /* שמירה על רוחב מקסימלי במסכים גדולים */
+        margin: auto; /* מרכז את התוכן */
+    }
+    
+    .features {
+        max-width: 1000px;
+        margin: auto;
+    }
+    
+    .feature {
+        width: 30%; /* התאמת הרוחב של כל פיצ'ר */
+    }
+}
+
+/* ============================ */
+/*       התאמות למסכים קטנים       */
+/* ============================ */
+
+html, body {
+    overflow-x: hidden; /* מונע גלילה אופקית */
+    text-align: center; /* ממרכז את כל התוכן */
+}
+/* tablet */
+@media (max-width: 1024px) {
+    .logo {
+        width: 60px; /* הקטנת גודל הלוגו במסכים קטנים */
+        height: auto; /* שמירה על יחס גובה-רוחב */
+    }
+    
+    
+}
+/* largh mobile */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 25px; /* הקטנת כותרות במסכים קטנים */
+    }
+    header {
+        text-align: center;
+        font-size: 10px;
+    }
+    
+    .home-container {
+        width: 90%; /* התאמת הרוחב של הקונטיינר */
+        padding: 20px;
+    }
+    
+    .features {
+        flex-direction: column; /* שינוי פיצ'רים לטור אחד */
+        align-items: center;
+    }
+    
+    .feature {
+        width: 80%; /* התאמת הרוחב של כל פיצ'ר */
+        margin-bottom: 20px;
+    }
+    
+    .back-button {
+        top: 100px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+    }
+    .logo{
+        width: 58px; 
+        height: auto;
+        top: 14px; /* מיקום הלוגו 5 פיקסלים מהחלק העליון */
+        right: 10px; /* מיקום הלוגו 40 פיקסלים מהחלק הימני */
+    }
+}
+    @media (max-width: 520px) {
+        .menu {
+            display: none; 
+        }
+        .amburger{
+            display: block;
+        } 
+    }
+
+/* mobile */
+    @media (max-width: 480px) {
+    h1 {
+        font-size: 14px; /* הקטנת כותרות במסכים קטנים */
+    }
+    .menu {
+        display: none; 
+    }
+    .amburger{
+        display: block;
+    }
+    .logo{
+        width: 40px; 
+        height: auto;
+        left: 90%;
+    }
+}
+

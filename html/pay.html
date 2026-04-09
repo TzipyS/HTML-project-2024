@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="../css/stylepay.css">
+    <title>עמוד קורסים ותשלום</title>
+    
+</head>
+<button class="back-button" onclick="goBack()">
+    <span class="material-icons">arrow_forward</span> <!-- שינוי לאייקון חץ ימינה -->
+</button>
+
+<body>
+    <div class="container">
+        <h2>קורסים מקצועיים למורים ומחנכים</h2>
+
+        <!-- טבלת הקורסים -->
+        <table>
+            <thead>
+                <tr>
+                    <th>מספר קורס</th>
+                    <th>שם הקורס</th>
+                    <th>מחיר (ש"ח)</th>
+                    <th>מספר נרשמים</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>כלים דיגיטליים להוראה מקוונת</td>
+                    <td>900</td>
+                    <td>450</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>פדגוגיה חדשנית בכיתה</td>
+                    <td>1,200</td>
+                    <td>300</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>ניהול כיתה ותקשורת אפקטיבית</td>
+                    <td>1,000</td>
+                    <td>350</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>התמודדות עם תלמידים בעלי צרכים מיוחדים</td>
+                    <td>1,500</td>
+                    <td>200</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>אסטרטגיות ללמידה פעילה</td>
+                    <td>800</td>
+                    <td>400</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>הערכה חלופית בחינוך</td>
+                    <td>700</td>
+                    <td>380</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>עידוד חשיבה יצירתית אצל תלמידים</td>
+                    <td>950</td>
+                    <td>220</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>ניהול זמן למורים</td>
+                    <td>600</td>
+                    <td>250</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>הוראת מדעים בצורה חווייתית</td>
+                    <td>1,100</td>
+                    <td>180</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>התמודדות עם שחיקה במקצוע ההוראה</td>
+                    <td>1,300</td>
+                    <td>150</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- טופס תשלום -->
+        <div class="form-section">
+            <h3>טופס תשלום</h3>
+            <form action="#" method="post">
+                <label for="course">בחר קורס:</label>
+                <select id="course" name="course" required>
+                    <option value="" disabled selected>בחר קורס</option>
+                    <option value="1">כלים דיגיטליים להוראה מקוונת</option>
+                    <option value="2">פדגוגיה חדשנית בכיתה</option>
+                    <option value="3">ניהול כיתה ותקשורת אפקטיבית</option>
+                    <option value="4">התמודדות עם תלמידים בעלי צרכים מיוחדים</option>
+                    <option value="5">אסטרטגיות ללמידה פעילה</option>
+                    <option value="6">הערכה חלופית בחינוך</option>
+                    <option value="7">עידוד חשיבה יצירתית אצל תלמידים</option>
+                    <option value="8">ניהול זמן למורים</option>
+                    <option value="9">הוראת מדעים בצורה חווייתית</option>
+                    <option value="10">התמודדות עם שחיקה במקצוע ההוראה</option>
+                </select>
+
+                <label for="fullName">שם מלא:</label>
+                <input type="text" id="fullName" name="fullName" required>
+
+                <label for="email">אימייל:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="creditCard">פרטי כרטיס אשראי:</label>
+                <input type="text" id="creditCard" name="creditCard" placeholder="1234-5678-9876-5432" required>
+
+                <label for="taxId">מספר עוסק/תעודת זהות:</label>
+                <input type="text" id="taxId" name="taxId" required>
+
+                <button type="submit">שלם עכשיו</button>
+            </form>
+        </div>
+        <div class="footers">
+            <p>כל הזכויות שמורות @ Tzipy Singer</p>
+        </div>
+    </div>
+    <script>
+        function goBack() {
+            window.history.back();
+        }
+    </script>
+</body>
+
+</html>
